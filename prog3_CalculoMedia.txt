@@ -1,0 +1,42 @@
+Problema 3: Cálculo da média de 3 notas (de um formando)
+
+
+
+Passo 1 : Criar uma variável do tipo decimal n1
+
+Passo 2 : Criar uma variável do tipo decimal n2
+
+Passo 3: Criar uma variável do tipo decimal n3
+
+Passo 4: Criar uma variável do tipo decimal para guardar o resultado da soma s
+
+Passo 5: Criar uma variável do tipo decimal para guardar o resultado da média m2
+ 
+Passo 6: Pedir ao utilizador que digite a primeira nota n1.
+
+Passo 7: Guardar o número em n1
+
+Passo 8: Testar número armazenado (Verdade? Salta para passo 9 | Falso? Salta para passo 7)
+
+Passo 9: Pedir ao utilizador que digite a segunda nota n2.
+
+Passo 10: Guardar o número em n2
+
+Passo 11: Testar número armazenado (Verdade? Salta para passo 12 | Falso? Salta para passo 9)
+
+Passo 12: Pedir ao utilizador que digite a terceira nota n3
+
+Passo 13: Guardar o número em n3
+
+Passo 14: Testar número armazenado (Verdade? Salta para passo 15 | Falso? Salta para passo 12)
+
+Passo 15: Efetuar a soma= n1 + n2 + n3.
+
+ Passo 16: Calcular a média= soma / 3.
+
+Passo 17:  se Media>9,4 informar (A média do formando é positiva)
+
+Passo 18: se media>6 e media < 9.4 (A média do formando é negativa e tera de ir a exame
+
+Passo 19: senão informar (A média negativa, o formando chumbou)
+

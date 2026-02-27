@@ -1,0 +1,72 @@
+Problema 1: Calcular o quadrado de um número
+
+ 
+Passo 1 ::  Criar uma variável para guardar o número digitado (n) e outra para guardar o resultado (Q)
+
+Passo 2 ::Pedir ao utilizador que digite um numero
+
+Passo 3:  Ler o numero
+
+Passo 4: Caso digite letra, voltar ao passo 2 
+
+Passo 5: Efetuar a operação do números multiplicado por ele mesmo dando o resultado pela variável criada
+
+Passo 6: Exibir o resultado (Q) ao utilizador.
+
+
+ 
+Problema 2: Determinar maior valor entre dois números decimais introduzidos 
+
+(compreendidos entre -50 e 50)
+
+ 
+Passo 1 ::  Criar variáveis para guardar os números digitados (a) e (b) e outra para guardar o resultado (Nmaior)
+
+Passo 2 ::Pedir ao utilizador que digite um número decimal entre -50 e 50.
+
+Passo 3:  Ler os números
+
+Passo 4: Caso digite números fora do intervalo, voltar ao passo 2
+
+Passo 5: Efetuar a condicional  (se a>b, exiba valor de (a) como maior (Nmaior), senão exiba (b) como  maior (Nmaior) ).
+
+Passo 6: Exibir o resultado pela variável (Nmaior) ao utilizador.
+
+
+ 
+Problema 3: Cálculo da média de 3 notas (de um formando)
+
+
+Passo 1 ::  Criar 2 variáveis, um array para guardar as notas digitadas (N1), (N2) e (N3) e outra para guardar o resultado da média (Media)
+
+Passo 2 ::Pedir ao utilizador que digite as 3 notas do formando.
+
+Passo 3:  Ler as notas N1, N2 e N3
+
+Passo 4: Caso digite as notas fora do intervalo de 0 a 20, voltar ao passo 2
+
+Passo 5: Efetuar a operação de calculo da média, ( Media = N1 + N2 + N3/ 3).
+
+Passo 6: Exibir o resultado pela variável (Media) ao utilizador.
+
+ 
+Problema 4: Dispomos de duas vasilhas com capacidades de 9 e 4 litros respectivamente. As vasilhas não têm nenhum tipo de marcação, de modo que não é possível ter medidas como metade ou um terço. Mostre uma sequência de passos, que usando as vasilhas de 9 e 4 litros encha uma terceira vasilha de medida desconhecida com seis litros de água. Só pode abrir a torneira e encher por 2x.
+
+Passo 1:Encher vasilha 1 (9Lt),  primeiro enchimento.
+
+Passo 2: Despejar o líquido da vasilha 1 na vasilha 2 até a sua capacidade que é 4Lts, a vasilha 1 ficará com 5Lts.
+
+Passo 3 : Depois descarta o liquido da vasilha 2. 
+
+Passo 4: Despeja novamente o liquido da vasilha 1 (5 Lts) na vasilha 2 (4 Lts) e na vasilha 1 ficará com 1 Lt.
+
+Passo 5:Despeja o liquido da vasilha 1 (1 Lt), na vasilha 3 que agora terá 1 Lt e descarta o líquido da vasilha 2.
+
+Passo 6: Novamente enche a vasilha de 9 Lts na torneira, despeja o líquido na vasilha 2 (4 Lts). A vasilha 1 ficará com 5 Lts.
+
+Passo 7: Por fim despeja o líquido da vasilha 1 na vasilha 3 que ficará com 6 Lts.
+
+
+
+
+ 
